@@ -1,0 +1,34 @@
+[
+  {
+    "id": "SKU-1001",
+    "title": "USB-C Cable",
+    "subtitle": "Rack A \u00b7 Accessories",
+    "status": "In stock",
+    "value": 48,
+    "detail": "Safety stock: 15 units. Scan or search by SKU."
+  },
+  {
+    "id": "SKU-1002",
+    "title": "Wireless Mouse",
+    "subtitle": "Rack B \u00b7 Electronics",
+    "status": "Low stock",
+    "value": 7,
+    "detail": "Safety stock: 15 units. Reorder recommended."
+  },
+  {
+    "id": "SKU-1003",
+    "title": "Laptop Stand",
+    "subtitle": "Rack C \u00b7 Accessories",
+    "status": "In stock",
+    "value": 32,
+    "detail": "Safety stock: 15 units. Stock level above threshold."
+  },
+  {
+    "id": "SKU-1004",
+    "title": "Power Adapter",
+    "subtitle": "Rack B \u00b7 Electronics",
+    "status": "Low stock",
+    "value": 11,
+    "detail": "Safety stock: 15 units. Reorder recommended."
+  }
+]

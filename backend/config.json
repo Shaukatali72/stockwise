@@ -1,0 +1,9 @@
+{
+  "name": "StockWise",
+  "actionType": "stock",
+  "statuses": [
+    "Low stock",
+    "In stock"
+  ],
+  "statusDone": "In stock"
+}

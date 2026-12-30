@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: shaukatali-stockwise-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PORTFOLIO_ACCESS_TOKEN
+        generateValue: true
